@@ -118,41 +118,5 @@ Akanksha Srivastava
 
 
 
-### 2. Output/working proof
-
-
-Tum **README me screenshots** bhi laga sakti ho. Ye project ko recruiter ko dikhane ke liye kaafi better banayega.
-
-
-Screenshots lene hain:
-
-
-1. **Login/Signup page**
-2. **Resume upload page**
-3. **ATS result dashboard**
-4. **Job Description Match result**
-5. **History page**
-6. **PDF report**
-
-
-Phir README me:
-
-
-```md
-## 📸 Screenshots
-
-
-### Login
-![Login](screenshots/login.png)
-
-
-### Resume Analysis Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-
-### Job Match
-![Job Match](screenshots/job-match.png)
-
-
-### Analysis History
+y
 ![History](screenshots/history.png)
